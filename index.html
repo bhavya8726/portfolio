@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Bhavya Nanda - BCA Student, Python & JavaScript Developer, and Problem Solver. Explore projects in DBMS, Flutter, and Web Development.">
+    <meta name="keywords"
+        content="Bhavya Nanda, BCA Student, Python Developer, JavaScript, Web Development, Portfolio, Darshan University, DBMS">
+    <meta name="author" content="Bhavya Nanda">
+
+    <title>Bhavya Nanda | Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <!-- icon link for browser tab -->
+    <link rel="icon" href="BN.png" type="image/x-icon">
+</head>
+
+<body>
+    <div id="progress-wrap">
+        <svg class="progress-circle" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+    <div class="cursor-follower"></div>
+
+    <canvas id="particles-canvas"></canvas>
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Bhavya<span class="text-accent">.</span></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <h1 class="hero-title reveal">Hello, I’m <span class="text-accent">Bhavya Nanda</span></h1>
+                    <h3 class="mb-4 reveal" style="font-weight: 300; min-height: 40px;">
+                        I am a <span class="typewriter-text" id="typewriter"></span>
+                    </h3>
+                    <p class="lead mb-5 reveal" style="max-width: 700px; margin: 0 auto;">
+                        BCA student building real projects and expanding skills in Python, JS, DBMS & Flutter.
+                    </p>
+                    <div class="reveal">
+                        <a href="#projects" class="btn btn-custom btn-primary-custom">See Projects</a>
+                        <a href="#contact" class="btn btn-custom btn-secondary-custom">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-white reveal">About Me</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 reveal">
+                    <div class="glass-card text-center">
+                        <p class="fs-5">
+                            I am a developer driven by the challenge of transforming complex problems into elegant,
+                            practical code. Currently pursuing my BCA, I specialize in building real-world applications
+                            using Python, JavaScript, and Flutter. I don’t just write code—I build solutions that bridge
+                            the gap between academic theory and functional, user-centric software. </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-white reveal">Skills & Tools</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3 reveal">
+                    <div class="glass-card text-center">
+                        <i class="fa-brands fa-python skill-icon"></i>
+                        <h4 class="text-white">Python</h4>
+                        <p class="small">Backend logic & Scripts</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 reveal">
+                    <div class="glass-card text-center">
+                        <i class="fa-brands fa-html5 skill-icon"></i>
+                        <h4 class="text-white">HTML & CSS</h4>
+                        <p class="small">Responsive Design</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 reveal">
+                    <div class="glass-card text-center">
+                        <i class="fa-brands fa-js skill-icon"></i>
+                        <h4 class="text-white">JavaScript</h4>
+                        <p class="small">Interactive Components</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 reveal">
+                    <div class="glass-card text-center">
+                        <i class="fa-solid fa-database skill-icon"></i>
+                        <h4 class="text-white">SQL / DBMS</h4>
+                        <p class="small">Database Management</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-white reveal">Highlighted Projects</h2>
+            </div>
+            <!-- ===== HERO FLUTTER PROJECT END ===== -->
+            <!-- ===== HERO FLUTTER PROJECT START ===== -->
+            <div class="col-md-12 reveal">
+                <div class="glass-card">
+                    <h4 class="text-white mb-3">
+                        Management App <span class="text-accent">(Flutter)</span>
+                    </h4>
+
+                    <p>
+                        <strong>Problem:</strong> Managing tasks, records, and daily workflows was inefficient due to
+                        poor UI
+                        and disconnected systems.
+                    </p>
+
+                    <p>
+                        <strong>Solution:</strong> Designed and developed a complete Flutter-based management
+                        application
+                        focusing on clean UI, structured logic, and offline-first functionality.
+                    </p>
+
+                    <p>
+                        <strong>What I Built:</strong>
+                    </p>
+                    <ul class="text-grey">
+                        <li>Responsive UI using Flutter widgets</li>
+                        <li>Business logic separation for scalability</li>
+                        <li>Local database using SQLite</li>
+                        <li>API integration for dynamic data handling</li>
+                    </ul>
+
+                    <p>
+                        <strong>Tech Stack:</strong> Flutter, Dart, SQLite, REST API
+                    </p>
+
+                    <div class="mt-4 project-links">
+                        <a href="https://github.com/bhavya8726/Flutter-" target="_blank"
+                            class="btn btn-sm btn-outline-light">
+                            <i class="fa-brands fa-github me-2"></i>View on GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <br>
+            <div class="row g-4">
+                <div class="col-md-6 reveal">
+                    <div class="glass-card">
+                        <h4 class="text-white mb-3">Library & Book Tracking (DBMS)</h4>
+                        <p>Description: Database logic for books & users. Efficiently manages inventory and tracking
+                            systems.</p>
+                        <div class="mt-4 project-links">
+                            <a href="https://github.com/bhavya8726/dbms" target="_blank"
+                                class="btn btn-sm btn-outline-light">
+                                <i class="fa-brands fa-github me-2"></i>View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 reveal">
+                    <div class="glass-card">
+                        <h4 class="text-white mb-3">Python Scripts & Utilities</h4>
+                        <p>Description: Practical Python programs & file handling. Automation scripts designed for daily
+                            tasks.</p>
+                        <div class="mt-4 project-links">
+                            <a href="https://github.com/bhavya8726/pyhon" target="_blank"
+                                class="btn btn-sm btn-outline-light">
+                                <i class="fa-brands fa-github me-2"></i>View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 reveal">
+                    <div class="glass-card">
+                        <h4 class="text-white mb-3">JavaScript Applications</h4>
+                        <p>Description: Interactive web components. Demonstrates DOM manipulation and modern JS
+                            features.</p>
+                        <div class="mt-4 project-links">
+                            <a href="https://github.com/bhavya8726/javascript" target="_blank"
+                                class="btn btn-sm btn-outline-light">
+                                <i class="fa-brands fa-github me-2"></i>View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 reveal">
+                    <div class="glass-card">
+                        <h4 class="text-white mb-3">Semester 5 Project</h4>
+                        <p>Description: Academic frontend + logic project. A comprehensive application built for
+                            university finals.</p>
+                        <div class="mt-4 project-links">
+                            <a href="https://github.com/bhavya8726/sem-5-project-" target="_blank"
+                                class="btn btn-sm btn-outline-light">
+                                <i class="fa-brands fa-github me-2"></i>View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-white reveal">Get In Touch</h2>
+            </div>
+            <div class="row justify-content-center g-5">
+                <div class="col-lg-5 reveal">
+                    <h3 class="text-white mb-4">Contact Information</h3>
+                    <p class="mb-4">Feel free to reach out for collaborations or just a friendly chat.</p>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h6 class="text-white mb-0">Email</h6>
+                            <p class="mb-0 small">bhavyananda226@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h6 class="text-white mb-0">Phone</h6>
+                            <p class="mb-0 small">+91 7016534083</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 reveal">
+                    <div class="glass-card">
+                        <div class="d-flex justify-content-end mb-3">
+                            <div class="toggle-container">
+                                <span class="me-2 text-white small"><i class="fa-solid fa-envelope"></i></span>
+                                <div class="form-check form-switch">
+                                    <input class="form-check-input" type="checkbox" id="msgModeToggle">
+                                </div>
+                                <span class="ms-2 text-white small"><i
+                                        class="fa-brands fa-whatsapp text-success"></i></span>
+                            </div>
+                        </div>
+
+                        <form id="contactForm">
+                            <div class="mb-3">
+                                <label class="text-white small mb-1">Name</label>
+                                <input type="text" id="name" class="form-control contact-input" placeholder="Your Name"
+                                    required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="text-white small mb-1">Email</label>
+                                <input type="email" id="email" class="form-control contact-input"
+                                    placeholder="Your Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="text-white small mb-1">Message</label>
+                                <textarea id="message" rows="4" class="form-control contact-input"
+                                    placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-custom btn-primary-custom w-100 mt-2" id="submitBtn">
+                                Send Message
+                            </button>
+                            <div id="statusMessage" class="mt-3 text-center text-accent fw-bold" style="display: none;">
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4" style="background: rgba(0,0,0,0.8); border-top: 1px solid var(--glass-border);">
+        <p class="mb-0 small text-white">&copy; 2026 Bhavya Nanda. All Rights Reserved.</p>
+        <div class="mt-2">
+            <a href="https://github.com/bhavya8726" class="text-grey mx-2"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/bhavya-nanda-0b3258307?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                class="text-grey mx-2"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/bhavya_nanda_07?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                class="text-grey mx-2"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/917016534083" target="_blank" class="floating-whatsapp" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+</body>
+
+</html>
